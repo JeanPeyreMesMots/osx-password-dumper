@@ -15,5 +15,5 @@ Useful for CTFs/Pentesting/Red Teaming on macOS systems.
 ## Usage
 
 ```bash
-sudo ./osx_password_cracker.sh OUTPUT_FILE /path/to/save/.plist
+sudo ./osx-password-cracker.sh OUTPUT_FILE /path/to/save/.plist
 ```
